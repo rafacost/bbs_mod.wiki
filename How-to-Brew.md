@@ -4,11 +4,11 @@ All phases of brewing a beer are done with the MicroBrewer.
 
 ![Recipe 1](https://raw.githubusercontent.com/rafacost/bbs_mod/1.12.2/src/main/resources/assets/bbs_mod/textures/wiki/mb1.png)
 
-2. Heating Water and adding the LME
+2. Heating Water and adding the LME (LME can stack to the desired final Lovibond/SRM)
 
 ![Recipe 2](https://raw.githubusercontent.com/rafacost/bbs_mod/1.12.2/src/main/resources/assets/bbs_mod/textures/wiki/mb2.png)
 
-3. Add the Hops to the Wort
+3. Add the Hops (Up to 64 hops) to the Wort
 
 ![Recipe 3](https://raw.githubusercontent.com/rafacost/bbs_mod/1.12.2/src/main/resources/assets/bbs_mod/textures/wiki/mb3.png)
 
